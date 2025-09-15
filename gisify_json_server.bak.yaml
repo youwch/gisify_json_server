@@ -1,0 +1,55 @@
+# 服务配置
+server:
+  host: 127.0.0.1
+  port: 7990
+  baseUrl: "/api"
+
+# 接口配置
+routes:
+  -
+    name: "日汇报"
+    url: "/zb_zbhbmain/GetJiaoBanContent"
+    method: "GET"
+    response:
+      success:
+        -
+          code: 200
+          data: "C://data/meirihuibao/ri.json"
+      failure:
+        -
+
+  -
+    name: "周汇报"
+    url: "/zb_zbhbmain/GetZhouJiaoBanContent"
+    method: "GET"
+    data:
+      success:
+        -
+          code: 200
+          data: "C://data/meirihuibao/zhou.json"
+      failure:
+        -
+
+  -
+    name: "月汇报"
+    url: "/zb_zbhbmain/GetYueJiaoBanContent"
+    method: "GET"
+    data:
+      success:
+        -
+          code: 200
+          data: "C://data/meirihuibao/yue.json"
+      failure:
+        -
+
+  -
+    name: "周会商"
+    url: "/zb_zbhbmain/GetHuishangContent"
+    method: "GET"
+    data:
+      success:
+        -
+          code: 200
+          data: "C://data/meirihuibao/huishang.json"
+      failure:
+        -
