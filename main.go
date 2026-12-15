@@ -43,6 +43,9 @@ func MakeRoute(g fiber.Router, r config.Route) error {
 		g.Get(r.Url, func (c *fiber.Ctx) error {
 			return c.Status(r.Response.Code).JSON(data)
 		}).Name(r.Name)
+		g.Get("/401", func (c *fiber.Ctx) error {
+			return c.Status(401).SendString("未认证")
+		}).Name(r.Name)
 	default:
 		return fmt.Errorf("error: method not allowed %s", m)
 	}

@@ -1,0 +1,22 @@
+# 服务配置
+server:
+  host: 127.0.0.1
+  port: 7990
+  baseUrl: "/api"
+
+# 接口配置
+routes:
+  -
+    name: "接口名称1"
+    url: "/demo/api/uri/1"
+    method: "GET"
+    response:
+      code: 200
+      data: "/demo/data/demo.json"
+  -
+    name: "接口名称2"
+    url: "/demo/api/uri/1"
+    method: "GET"
+    response:
+      code: 200
+      data: "/demo/data/demo.json"
